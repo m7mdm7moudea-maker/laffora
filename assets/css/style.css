@@ -398,3 +398,5 @@ html[dir="ltr"] .cart-panel{--from:100%}
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
   .reveal,.hero-title .w{opacity:1;transform:none;filter:none}
 }
+
+.count[hidden]{display:none}
