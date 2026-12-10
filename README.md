@@ -18,4 +18,7 @@ python -m http.server 8000
 Settings ← Pages ← Source: `Deploy from a branch` ← `main` / `root`
 
 ## حزمة الهوية الكاملة
-`laffora-complete.zip` (٣١٢ ميجا) مرفوعة في Releases، لأن GitHub مش بيقبل ملف أكبر من ١٠٠ ميجا جوه الريبو.
+في الريبو البرايفت `laffora-brand`.
+
+## متابعة الشغل من شات جديد
+استخدم البرومبت اللي في [HANDOFF.md](HANDOFF.md).
